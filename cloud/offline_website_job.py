@@ -9,7 +9,8 @@ import re
 import shutil
 import subprocess
 import sys
-from datetime import datetime
+import os
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -157,9 +158,20 @@ def update_workbook(now: datetime, slot: str, candidate: dict | None, status: st
     book.save(path)
 
 
+def scheduled_slot(now: datetime) -> tuple[datetime, str]:
+    schedule = os.environ.get("AMALA_SCHEDULE", "").strip()
+    slots = {"30 4 * * *": (4, 30, "1000"), "30 16 * * *": (16, 30, "2200")}
+    if schedule not in slots:
+        return now, "2200" if now.hour >= 16 or now.hour < 4 else "1000"
+    hour, minute, slot = slots[schedule]
+    current_utc = datetime.now(timezone.utc)
+    scheduled_utc = current_utc.replace(hour=hour, minute=minute, second=0, microsecond=0)
+    if scheduled_utc > current_utc:
+        scheduled_utc -= timedelta(days=1)
+    return scheduled_utc.astimezone(IST), slot
+
 def main() -> int:
-    now = datetime.now(IST)
-    slot = "2200" if now.hour >= 16 or now.hour < 4 else "1000"
+    now, slot = scheduled_slot(datetime.now(IST))
     marker_dir = ROOT / "work" / "cloud-runs"
     marker_dir.mkdir(parents=True, exist_ok=True)
     marker = marker_dir / f"{now.date().isoformat()}-{slot}.json"
