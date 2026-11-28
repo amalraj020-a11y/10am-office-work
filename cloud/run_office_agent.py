@@ -21,7 +21,7 @@ from reconcile_partial import reconcile
 
 ROOT = Path(__file__).resolve().parents[1]
 STATE = Path.home() / '.local/share/amala-office'
-MODEL = ('openai', 'gpt-6-astra')
+MODEL = ('openai', 'gpt-6-luna')
 
 
 def find_objects(value):
@@ -172,7 +172,7 @@ Do not stop solely because the clock is outside 10:00–11:00 IST.
         # Each daily or manual run needs its own conversation. Reusing the agent's
         # main session accumulated earlier probes and inflated model context.
         session_key = 'agent:amala-office:office-' + name
-        command = ['openclaw', 'agent', '--agent', 'amala-office',
+        command = ['openclaw', 'agent', '--agent', 'amala-office', '--model', 'openai/gpt-6-luna',
                    '--session-key', session_key, '--message-file',
                    str(prompt_path), '--thinking', 'low',
                    '--timeout', '3300', '--json']
