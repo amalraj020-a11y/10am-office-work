@@ -1,16 +1,18 @@
 # 10 AM Office Work
 
-> **Current EC2 setup:** See [cloud/README.md](cloud/README.md) and
-> [cloud/RULEBOOK.md](cloud/RULEBOOK.md). The EC2 10 AM job is paused after
-> unsuccessful full-workflow tests on 25 October 2026. WhatsApp registration
-> verification and an email adapter are not available yet. The Windows
-> instructions below describe the
-> historical prototype, not a working cloud schedule. Server setup/repair by Codex
-> is authorized; scheduled business work must run through OpenClaw and local Qwen.
+> **EC2 status (2026-11-28):** The 10 AM timer is active, but runs on
+> 25-28 November failed before prospect research because `gpt-6-astra` is not
+> supported for the connected ChatGPT account. The runner now pins the verified
+> `openai/gpt-6-luna` route (GitHub commit `c891393`). EC2's Gmail sender is
+> already `amalaraj020@gmail.com`; its refresh token is expired (`invalid_grant`),
+> so email outreach remains blocked until Amala's send-only Google authorization
+> is renewed. No new business email was sent in those failed runs. The timer and
+> mail path are not considered recovered until the renewal check passes.
+> The Windows/Qwen instructions below describe the historical prototype.
 
 **25 October one-off preview:** [Nerdvana Bookstore & Cafe](https://amalraj020-a11y.github.io/10am-office-work/websites/nerdvana-bookstore-cafe/) is live with [desktop and mobile screenshots](work/nerdvana-bookstore-cafe/README.md). Qwen chose the prospect and template and wrote copy and an email draft through OpenClaw; Codex assembled and verified the page. The email was not sent because OpenClaw has no connected mail adapter. This test excluded WhatsApp and Excel. The daily job is still disabled.
 
-Amala's 10:00–11:00 AM local-business website workflow, powered by local Ollama `qwen3:4b`.
+Amala's 10:00–11:00 AM local-business website workflow, orchestrated by OpenClaw on EC2 via the approved `openai/gpt-6-luna` ChatGPT OAuth profile.
 
 ## Goal
 
@@ -35,7 +37,7 @@ Codex is prohibited from running, sending, or orchestrating this workflow. OpenC
 
 ## Execution ownership
 
-Qwen `qwen3:4b` generates the website copy and outreach message. OpenClaw performs GitHub, email, and WhatsApp actions and reports the exact result. Codex must not perform any project action, including sending, browser control, orchestration, or fallback execution.
+The EC2 office runner calls the supported `openai/gpt-6-luna` model through the approved ChatGPT OAuth profile. OpenClaw performs research, website work, GitHub, email, WhatsApp, and reporting. Codex must not send business outreach or act as a workflow fallback.
 
 ## Operating rules
 

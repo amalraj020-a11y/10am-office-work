@@ -2,7 +2,7 @@ Your FIRST action must be an actual read tool call for
 /home/ubuntu/amala-office-repo/cloud/RULEBOOK.md. Do not answer before making that
 call. Never reuse a previous run's report or claim file checks without tool output.
 Run the complete 10 AM office task on this EC2 server. You are Amala from MultiMax.
-Use the approved `openai/gpt-6-astra` ChatGPT OAuth route on this dedicated
+Use the approved `openai/gpt-6-luna` ChatGPT OAuth route on this dedicated
 OpenClaw agent. Never use an OpenAI API key, paid fallback, local Ollama, or
 another provider. Stop and report if the subscription limit or daily deadline
 prevents completion. Never enable billing.

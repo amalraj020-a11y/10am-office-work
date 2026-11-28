@@ -18,7 +18,7 @@ GOOD_SEND = {'accepted', 'sent', 'delivered'}
 
 def has_expected_route(value):
     if isinstance(value, dict):
-        if value.get('provider') == 'openai' and value.get('model') == 'gpt-6-astra':
+        if value.get('provider') == 'openai' and value.get('model') == 'gpt-6-luna':
             return True
         return any(has_expected_route(child) for child in value.values())
     if isinstance(value, list):
@@ -47,7 +47,7 @@ def reconcile(started_at, run_dir):
         raise ValueError('Recovery requires exactly one record from this run')
     record, data = candidates[0]
     slug = record.parent.name
-    if data.get('model') != 'openai/gpt-6-astra':
+    if data.get('model') != 'openai/gpt-6-luna':
         raise ValueError('Recovery record has an unexpected model')
     agent_output = json.loads((run_dir / 'agent-output.json').read_text())
     if not has_expected_route(agent_output):

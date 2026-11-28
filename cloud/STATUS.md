@@ -1,3 +1,18 @@
+# EC2 office worker status - 2026-11-28
+
+The `amala-office.timer` is enabled and active for 10:00 Asia/Kolkata. Its
+runs on 25-28 November exited before prospect research: OpenClaw returned HTTP
+400 because `gpt-6-astra` is not supported for this ChatGPT account. The worker
+now explicitly selects `openai/gpt-6-luna`; a no-send OpenClaw probe returned
+`MODEL_OK`, and the runner/model validation fix was pushed as commit `c891393`.
+
+Email did not send in those runs because no business workflow started. The
+EC2 Gmail check separately reports `invalid_grant` for the configured sender
+`amalaraj020@gmail.com`; its send-only authorization must be renewed before
+business email can work. The November 28 failed-run owner report was accepted
+by the `amala` WhatsApp account. No prospective-business email was sent in that
+run. Do not describe email outreach as repaired until a fresh-token check passes.
+
 # EC2 office worker status — 2026-11-14
 
 The timer definitions now use `Persistent=true`. If the EC2 host is rebooting

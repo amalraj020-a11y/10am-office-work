@@ -56,7 +56,7 @@ def read_oauth_status():
 def live_refresh_check():
     session = 'agent:amala-office:auth-watch-' + str(int(time.time()))
     result = subprocess.run([
-        'openclaw', 'agent', '--agent', 'amala-office', '--session-key', session,
+        'openclaw', 'agent', '--agent', 'amala-office', '--model', 'openai/gpt-6-luna', '--session-key', session,
         '--message', 'Reply exactly AUTH_OK. Do not use tools or take any other action.',
         '--thinking', 'low', '--timeout', '60', '--json'],
         cwd=ROOT, capture_output=True, text=True, timeout=75, check=False)
@@ -66,7 +66,7 @@ def live_refresh_check():
         payload = json.loads(result.stdout)
     except json.JSONDecodeError:
         return False
-    route = any(item.get('provider') == 'openai' and item.get('model') == 'gpt-6-astra'
+    route = any(item.get('provider') == 'openai' and item.get('model') == 'gpt-6-luna'
                 for item in objects(payload))
     reply = any(isinstance(item.get('terminalReply'), dict) and
                 item['terminalReply'].get('text', '').strip() == 'AUTH_OK'

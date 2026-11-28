@@ -1,6 +1,17 @@
 # EC2 office runtime setup
 
-Status on 25 October 2026: the daily 10 AM Asia/Kolkata office schedule is
+## Current status ? 2026-11-28
+
+The EC2 10 AM timer is active. Runs on 25-28 November failed immediately because
+`gpt-6-astra` is not supported by the connected ChatGPT account. The runner now
+pins `openai/gpt-6-luna`, which passed a no-send OpenClaw probe; the repair is in
+GitHub commit `c891393`. The configured Gmail sender is `amalaraj020@gmail.com`,
+but its EC2 refresh token currently returns `invalid_grant`. Business email
+outreach will remain blocked until the same send-only Gmail authorization is
+renewed and checked. The timer must not be reported as fully operational before
+that check succeeds. Older setup notes below are historical.
+
+Historical status on 25 October 2026: the daily 10 AM Asia/Kolkata office schedule is
 installed on EC2 but **disabled**. The test probe passed, but two real runs did
 not complete a new prospect, site, deployment, or outreach. The latest run was
 stopped after four read-only actions because Qwen repeated repository checks.
@@ -31,7 +42,7 @@ before the next Qwen decision. Prompt-only one-call instructions proved insuffic
 It uses existing Amala permissions, explicit Groq Qwen with no fallback, a process
 lock, a 55-minute deadline and a bounded token budget. The systemd service survives
 the Windows PC shutting down. The intended OpenClaw schedule is 10 AM
-Asia/Kolkata; it is currently paused after the failed tests.
+Asia/Kolkata; it was paused at that point after the failed tests.
 Private run state stays under ~/.local/share/amala-office/runs. Unknown results
 are not automatically replayed. The worker sends the actual outcome to the existing
 owner destination. A successful launcher alone does not mean business work finished.
