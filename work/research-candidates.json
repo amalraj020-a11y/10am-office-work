@@ -2,7 +2,7 @@
   "city": "Warsaw, Poland",
   "category": "bakery",
   "source": "OpenStreetMap via Overpass API",
-  "queried_at": "2026-11-28T13:21:51.221563+00:00",
+  "queried_at": "2026-11-29T06:41:42.757896+00:00",
   "note": "No website tag is NOT proof a website is absent. Verify independently.",
   "candidates": [
     {
@@ -101,17 +101,6 @@
       "phone_unverified": "+48 22 870 61 83",
       "source_url": "https://www.openstreetmap.org/node/4735363621",
       "osm_id": "node/4735363621",
-      "website_tag_absent": true,
-      "verification_status": "needs independent website and contact checks"
-    },
-    {
-      "business_name": "Galeria Wypieków Lubaszka",
-      "city": "Warsaw, Poland",
-      "category": "bakery",
-      "email_unverified": "",
-      "phone_unverified": "+48 22 826 80 78",
-      "source_url": "https://www.openstreetmap.org/node/5263246523",
-      "osm_id": "node/5263246523",
       "website_tag_absent": true,
       "verification_status": "needs independent website and contact checks"
     },
@@ -277,6 +266,17 @@
       "phone_unverified": "+48 734 904 944",
       "source_url": "https://www.openstreetmap.org/node/8946537295",
       "osm_id": "node/8946537295",
+      "website_tag_absent": true,
+      "verification_status": "needs independent website and contact checks"
+    },
+    {
+      "business_name": "Grzybki",
+      "city": "Warsaw, Poland",
+      "category": "bakery",
+      "email_unverified": "",
+      "phone_unverified": "+48 538 616 133",
+      "source_url": "https://www.openstreetmap.org/node/9079513501",
+      "osm_id": "node/9079513501",
       "website_tag_absent": true,
       "verification_status": "needs independent website and contact checks"
     }

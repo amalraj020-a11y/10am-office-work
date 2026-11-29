@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-29",
+  "slot": "1000",
+  "status": "complete",
+  "business_name": "Grzybki",
+  "city": "Warsaw, Poland",
+  "source": "https://www.openstreetmap.org/node/561287492",
+  "website_tag_absent": true,
+  "contact_status": "needs independent confirmation",
+  "outreach_status": "draft_only",
+  "site_path": "websites/grzybki/index.html",
+  "live_url": "https://amalraj020-a11y.github.io/10am-office-work/websites/grzybki/",
+  "screenshots": [
+    "work/screenshots/grzybki-desktop.png",
+    "work/screenshots/grzybki-mobile.png"
+  ],
+  "tests": "PASS",
+  "money_impact": "\u20b90",
+  "credential_access": "none",
+  "note": "Public OpenStreetMap evidence had no website tag, which is not proof that no website exists. Contact is unverified; outreach remains draft-only until independent identity/contact verification."
+}
