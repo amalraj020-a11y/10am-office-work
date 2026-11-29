@@ -1,0 +1,39 @@
+{
+  "checked_at": "2026-11-29T10:06:00+05:30",
+  "business_name": "Caicos Bakery",
+  "city": "Grace Bay, Providenciales, Turks and Caicos Islands",
+  "category": "Bakery and cafe",
+  "contact_source": "https://www.visittci.com/providenciales/caicos-bakery",
+  "public_email": "bakerytc@gmail.com",
+  "channel": "email",
+  "identity_match": "Visit Turks and Caicos Islands page names Caicos Bakery at Caicos Cafe Plaza, 295 Grace Bay Road, Grace Bay, Providenciales, and shows bakerytc@gmail.com on the same listing. Page was fetched 2026-11-28 and last editor review is 2026-11-16. Tripadvisor's claimed Caicos Bakery listing also publishes the same email and address.",
+  "website_research": {
+    "finding": "No standalone official website found. The tourism board's Website link goes to Facebook; Caicos Index says no website listed. Exact-name searches returned directory/social listings and no business-owned domain. Treat absence as an evidence-based finding, not exhaustive proof.",
+    "sources": [
+      "https://www.visittci.com/providenciales/caicos-bakery",
+      "https://caicosindex.com/business/caicos-bakery",
+      "https://www.tripadvisor.co.uk/Restaurant_Review-g147399-d2148169-Reviews-Caicos_Bakery-Providenciales_Turks_and_Caicos.html"
+    ],
+    "social_link": "https://www.facebook.com/FredEricTatiana/"
+  },
+  "public_facts": [
+    "Located at Caicos Cafe Plaza, 295 Grace Bay Road, Grace Bay, Providenciales",
+    "French bakery with breads, croissants, pastries, sandwiches, quiches and coffee",
+    "Closed for the season until December 14, according to Visit Turks and Caicos Islands"
+  ],
+  "whatsapp": "No public business phone found on current identity-matched sources; WhatsApp not qualified and not checked for registration.",
+  "sender_check": "EC2 gog auth list showed the configured Gmail account with gmail.send scope; no message was sent.",
+  "selection_gate": "Public email and matching identity recorded before any template selection or website code.",
+  "template_gate": {
+    "checked_at": "2026-11-29T10:15:00+05:30",
+    "outcome": "blocked before template selection or download",
+    "details": "Inspected current ThemeWagon free templates and their authors. Restaurant options whose free plans explicitly require footer attribution were rejected under RULEBOOK.md step 6. Other candidates lacked a verifiable source repository/license or had a dead preview. No template was selected or downloaded and no website code was written.",
+    "evidence_urls": [
+      "https://themewagon.com/themes/restaurant-tailwind/",
+      "https://themewagon.com/themes/free-bootstrap-4-html-5-restaurant-website-template-restaurantly/",
+      "https://themewagon.com/themes/bootstrap-5-html5-bakery-website-template-baker/",
+      "https://themewagon.com/themes/free-html5-responsive-restaurant-template/",
+      "https://themewagon.com/license/"
+    ]
+  }
+}

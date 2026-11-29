@@ -1,0 +1,26 @@
+{
+  "business_name": "Caicos Bakery",
+  "city": "Grace Bay, Providenciales, Turks and Caicos Islands",
+  "category": "Bakery and cafe",
+  "source_urls": [
+    "https://www.visittci.com/providenciales/caicos-bakery",
+    "https://caicosindex.com/business/caicos-bakery",
+    "https://www.tripadvisor.co.uk/Restaurant_Review-g147399-d2148169-Reviews-Caicos_Bakery-Providenciales_Turks_and_Caicos.html"
+  ],
+  "contact_source": "https://www.visittci.com/providenciales/caicos-bakery",
+  "template_name": "",
+  "template_url": "",
+  "license": "",
+  "model": "openai/gpt-6-luna (ChatGPT OAuth)",
+  "commit": "",
+  "live_url": "",
+  "screenshots": [],
+  "outreach_text": "",
+  "channel": "email verified; WhatsApp unavailable/unqualified",
+  "send_status": "not sent",
+  "message_id": "",
+  "updated_at": "2026-11-29T10:15:00+05:30",
+  "blocker": "Stopped before template selection/download and site code: could not verify a fresh ThemeWagon template with a usable free attribution-removal license and verifiable source repository/pinned commit. Reviewed restaurant candidates with required free-tier visible credits and rejected them per cloud/RULEBOOK.md step 6; other candidates had no verified source/license or dead preview. No outreach was attempted.",
+  "contact_email": "bakerytc@gmail.com",
+  "evidence_file": "work/caicos-bakery-providenciales/research-evidence.json"
+}
