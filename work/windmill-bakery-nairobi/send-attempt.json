@@ -1,0 +1,31 @@
+{
+  "channel": "email",
+  "recipient": "windmillkenya@gmail.com",
+  "subject": "A website concept for Windmill Bakery, Nairobi",
+  "body_file": "work/windmill-bakery-nairobi/outreach.txt",
+  "body_sha256": "7d048bd9491c0832fb55e5e7753ea842df1d366eb0eb8ec54b9b8c3ef61df158",
+  "attachments": [
+    {
+      "path": "work/screenshots/windmill-bakery-nairobi-desktop.png",
+      "sha256": "614df6a5a7f2134ca8d4f5a2f20d2f7c53247fda073f9d76731981cb2f46d766"
+    },
+    {
+      "path": "work/screenshots/windmill-bakery-nairobi-mobile.png",
+      "sha256": "6f2b193556a6abdcc05fbd2d874e5532f3654a481bd143b2fb19edb0ad043662"
+    }
+  ],
+  "status": "unknown",
+  "started_at": "2026-12-04T10:28:32+05:30",
+  "provider_message_id": "",
+  "error_class": "provider_or_helper_rejected",
+  "finished_at": "2026-12-04T10:28:32+05:30",
+  "helper_exit_code": 1,
+  "provider_receipt": "none",
+  "delivery_state": "not confirmed",
+  "reconciliation": {
+    "gog_read_only_search": "failed with OAuth invalid_grant (token expired or revoked); could not reconcile through configured sender",
+    "connected_gmail_search": "no matching thread returned; not treated as a receipt because account linkage was not confirmed",
+    "whatsapp": "not attempted; registration unresolved"
+  },
+  "resolution": "No retry: the helper returned nonzero without a provider message ID, and acceptance could not be reconciled."
+}

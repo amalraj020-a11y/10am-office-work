@@ -35,5 +35,22 @@
       "sha256": "6f2b193556a6abdcc05fbd2d874e5532f3654a481bd143b2fb19edb0ad043662",
       "bytes": 192580
     }
+  ],
+  "deployment_run": "https://github.com/amalraj020-a11y/10am-office-work/actions/runs/47270236129",
+  "deployment_sha": "e620ace785ded51b2c14e25361ba9fecf608ac64",
+  "deployment_conclusion": "success",
+  "screenshot_publication": [
+    {
+      "url": "https://amalraj020-a11y.github.io/10am-office-work/work/screenshots/windmill-bakery-nairobi-desktop.png",
+      "http": 200,
+      "sha256": "614df6a5a7f2134ca8d4f5a2f20d2f7c53247fda073f9d76731981cb2f46d766",
+      "matches_local": true
+    },
+    {
+      "url": "https://amalraj020-a11y.github.io/10am-office-work/work/screenshots/windmill-bakery-nairobi-mobile.png",
+      "http": 200,
+      "sha256": "6f2b193556a6abdcc05fbd2d874e5532f3654a481bd143b2fb19edb0ad043662",
+      "matches_local": true
+    }
   ]
 }

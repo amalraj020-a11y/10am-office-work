@@ -1,0 +1,32 @@
+{
+  "business_name": "Mang Delfin's Putong Polo, Pancit Malabon and Native Kakanin",
+  "city": "Valenzuela City, Metro Manila, Philippines",
+  "category": "Traditional rice cakes and Filipino food shop",
+  "source_urls": [
+    "https://www.findglocal.com/PH/Valenzuela/634842209981789/Mang-Delfin's-Putong-Polo,-Pancit-Malabon-and-Native-Kakanin",
+    "https://pccivalenzuela.com/",
+    "https://foodbevexpo.ph/2025-exhibitor-index/",
+    "https://dtiwebfiles.s3.ap-southeast-1.amazonaws.com/KMME/KMME%20Coffee%20Table%20Book.pdf"
+  ],
+  "contact_source": "https://www.findglocal.com/PH/Valenzuela/634842209981789/Mang-Delfin's-Putong-Polo,-Pancit-Malabon-and-Native-Kakanin",
+  "contact_channels": [
+    {
+      "channel": "whatsapp",
+      "public_business_phone": "+639393503324",
+      "listing_label": "SMART mobile for South Supermarket Karuhatan branch",
+      "adapter_lookup": "timed out without a registration result"
+    }
+  ],
+  "contact_validation": {
+    "checked_at": "2026-12-04T10:07:00+05:30",
+    "identity_match": "Current business listing names Mang Delfin's Putong Polo, Pancit Malabon and Native Kakanin, gives its Karuhatan location and posts 2026 business updates; PCCI Valenzuela and the 2025 F&B Expo independently identify the same business.",
+    "channel_source": "Current public listing labels +63 939 350 3324 as its SMART mobile contact for South Supermarket Karuhatan; WhatsApp registration has not yet been confirmed by the connected adapter.",
+    "official_website_check": "Exact-name public searches and linked business profile returned the Facebook page as the website link; no standalone official domain was found. Continue checking public listings/social profile before selection.",
+    "whatsapp": "unverified: one connected-adapter resolution attempt timed out without a registration result",
+    "email": "No current publicly associated business email found; excluded."
+  },
+  "status": "skipped_no_verified_channel",
+  "send_status": "not_attempted",
+  "blocker": "The public phone could not be validated as a WhatsApp account: openclaw channels resolve timed out without a result. No current public business email was found. Skipped before template selection and website work.",
+  "updated_at": "2026-12-04T10:12:00+05:30"
+}

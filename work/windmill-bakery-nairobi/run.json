@@ -14,24 +14,34 @@
     {
       "channel": "email",
       "public_business_email": "windmillkenya@gmail.com",
-      "sender_status": "configured Gmail OAuth refresh check passed",
-      "mailbox_delivery": "not tested"
+      "source": "https://www.kenyabizlist.com/business/8989-windmill-bakery-cafe-and-snack-bar",
+      "sender_status": "Initial check returned ready; send helper later returned nonzero without message ID; a read-only Gmail query then returned OAuth invalid_grant. Provider acceptance and delivery are unconfirmed.",
+      "mailbox_delivery": "not confirmed"
     },
     {
       "channel": "whatsapp",
-      "adapter_lookup": "not attempted; no verified WhatsApp registration"
+      "public_business_phones": [
+        "020 3587352",
+        "0722 272750"
+      ],
+      "normalized_mobile_for_lookup": "+254722272750",
+      "source": "https://www.kenyabizlist.com/business/8989-windmill-bakery-cafe-and-snack-bar",
+      "adapter_account": "amala",
+      "adapter_status": "account probe had shown linked/healthy",
+      "recipient_registration": "unverified: openclaw channels resolve timed out without a result",
+      "outreach": "not attempted"
     }
   ],
   "contact_validation": {
-    "checked_at": "2026-12-04T10:12:00+05:30",
+    "checked_at": "2026-12-04T10:33:26+05:30",
     "identity_match": "KenyaBizList identifies the exact business name, Parklands/Highridge Nairobi address and bakery category alongside the email. RestaurantGuru independently lists the exact business name on Parklands Road, Nairobi, and shows fresh activity/reviews updated within the past week.",
-    "channel_source": "KenyaBizList's current public business listing visibly associates windmillkenya@gmail.com with this business; its website field is blank. The configured Gmail OAuth sender refresh check passed. No inbox-delivery claim is made.",
+    "channel_source": "Current KenyaBizList page visibly associates windmillkenya@gmail.com and the listed phones with this exact business. The configured sender check initially returned ready, but final reconciliation could not confirm send acceptance because Gmail OAuth returned invalid_grant. No WhatsApp recipient registration was inferred from the phone.",
     "official_website_check": "Exact-name searches returned directory/listing pages rather than a standalone official domain. KenyaBizList's website field is blank; no linked official website was found in the reviewed listings. Treat absence as evidence-limited, not absolute.",
     "phone": "Public phone numbers are listed, but WhatsApp registration has not been confirmed and is excluded from outreach."
   },
-  "status": "pre_send_screenshot_publication_pending",
-  "send_status": "not_attempted",
-  "updated_at": "2026-12-04T10:26:00+05:30",
+  "status": "blocked_outreach_channel_unverified",
+  "send_status": "unknown",
+  "updated_at": "2026-12-04T10:33:26+05:30",
   "template_name": "Restoran",
   "template_url": "https://themewagon.com/themes/restoran-free-responsive-bootstrap-5-restaurant-website-template/",
   "template_repository": "https://github.com/technext/restoran",
@@ -39,11 +49,11 @@
   "license": "Creative Commons Attribution 4.0 (HTML Codex; preserve author attribution and backlink)",
   "model": "openai/gpt-6-luna (ChatGPT OAuth)",
   "live_url": "https://amalraj020-a11y.github.io/10am-office-work/websites/windmill-bakery-nairobi/",
-  "blocker": "Publish and verify both screenshot URLs before outreach.",
-  "commit": "a5b08e7f469d7be15863a1b749b8563e14543929",
+  "blocker": "Email helper returned nonzero without a provider message ID; the configured Gmail read-only query then reported OAuth invalid_grant, so acceptance cannot be confirmed. WhatsApp lookup for the public mobile timed out, leaving recipient registration unverified. No repeat send was made.",
+  "commit": "e620ace785ded51b2c14e25361ba9fecf608ac64",
   "website_commit": "a5b08e7f469d7be15863a1b749b8563e14543929",
-  "latest_deployment_sha": "a5b08e7f469d7be15863a1b749b8563e14543929",
-  "deployment_run": "https://github.com/amalraj020-a11y/10am-office-work/actions/runs/47269914068",
+  "latest_deployment_sha": "e620ace785ded51b2c14e25361ba9fecf608ac64",
+  "deployment_run": "https://github.com/amalraj020-a11y/10am-office-work/actions/runs/47270236129",
   "screenshots": [
     {
       "view": "desktop",
@@ -60,5 +70,22 @@
   ],
   "outreach_text": "Hello Windmill Bakery team,\n\nI\u2019m Amala from MultiMax. We build affordable websites for local businesses. I put together an independent website concept based on the public listing for Windmill Bakery, Cafe And Snack Bar in Parklands. It\u2019s only a preview concept, not your official website, and can be adjusted to your preferences and photos.\n\nLive preview: https://amalraj020-a11y.github.io/10am-office-work/websites/windmill-bakery-nairobi/\nSource: https://github.com/amalraj020-a11y/10am-office-work/tree/a5b08e7/websites/windmill-bakery-nairobi\nDesktop screenshot: https://amalraj020-a11y.github.io/10am-office-work/work/screenshots/windmill-bakery-nairobi-desktop.png\nMobile screenshot: https://amalraj020-a11y.github.io/10am-office-work/work/screenshots/windmill-bakery-nairobi-mobile.png\n\nI\u2019ve attached both screenshots too. If the direction feels useful, reply and we can discuss a small agreed budget and what you\u2019d want changed. Online ordering or other backend features could be considered later if needed.\n\nBest,\nAmala\nMultiMax\n",
   "channel": "email",
-  "message_id": ""
+  "message_id": "",
+  "channel_outcomes": [
+    {
+      "channel": "email",
+      "state": "unknown",
+      "helper_exit_code": 1,
+      "provider_message_id": "",
+      "provider_acceptance": "unconfirmed",
+      "delivery": "unconfirmed",
+      "note": "Do not retry; OAuth invalid_grant prevented reconciliation."
+    },
+    {
+      "channel": "whatsapp",
+      "state": "unavailable_unverified",
+      "provider_message_id": "",
+      "note": "Adapter lookup timed out for the publicly listed mobile; no message sent."
+    }
+  ]
 }
