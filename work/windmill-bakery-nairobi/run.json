@@ -5,7 +5,9 @@
   "source_urls": [
     "https://www.kenyabizlist.com/business/8989-windmill-bakery-cafe-and-snack-bar",
     "https://restaurantguru.com/amp/Windmill-Bakery-Cafe-And-Snack-Bar-Nairobi",
-    "https://scraper.africa/kenya/nairobi/restaurants/"
+    "https://scraper.africa/kenya/nairobi/restaurants/",
+    "https://www.westlandsconnect.com/directory/",
+    "https://ikonairobi.com/area/parklands/restaurants/"
   ],
   "contact_source": "https://www.kenyabizlist.com/business/8989-windmill-bakery-cafe-and-snack-bar",
   "contact_channels": [
@@ -27,9 +29,9 @@
     "official_website_check": "Exact-name searches returned directory/listing pages rather than a standalone official domain. KenyaBizList's website field is blank; no linked official website was found in the reviewed listings. Treat absence as evidence-limited, not absolute.",
     "phone": "Public phone numbers are listed, but WhatsApp registration has not been confirmed and is excluded from outreach."
   },
-  "status": "pending_deployment",
+  "status": "pre_send_screenshot_publication_pending",
   "send_status": "not_attempted",
-  "updated_at": "2026-12-04T10:18:00+05:30",
+  "updated_at": "2026-12-04T10:26:00+05:30",
   "template_name": "Restoran",
   "template_url": "https://themewagon.com/themes/restoran-free-responsive-bootstrap-5-restaurant-website-template/",
   "template_repository": "https://github.com/technext/restoran",
@@ -37,5 +39,26 @@
   "license": "Creative Commons Attribution 4.0 (HTML Codex; preserve author attribution and backlink)",
   "model": "openai/gpt-6-luna (ChatGPT OAuth)",
   "live_url": "https://amalraj020-a11y.github.io/10am-office-work/websites/windmill-bakery-nairobi/",
-  "blocker": "Deployment and current screenshot verification pending."
+  "blocker": "Publish and verify both screenshot URLs before outreach.",
+  "commit": "a5b08e7f469d7be15863a1b749b8563e14543929",
+  "website_commit": "a5b08e7f469d7be15863a1b749b8563e14543929",
+  "latest_deployment_sha": "a5b08e7f469d7be15863a1b749b8563e14543929",
+  "deployment_run": "https://github.com/amalraj020-a11y/10am-office-work/actions/runs/47269914068",
+  "screenshots": [
+    {
+      "view": "desktop",
+      "path": "work/screenshots/windmill-bakery-nairobi-desktop.png",
+      "url": "https://amalraj020-a11y.github.io/10am-office-work/work/screenshots/windmill-bakery-nairobi-desktop.png",
+      "sha256": "614df6a5a7f2134ca8d4f5a2f20d2f7c53247fda073f9d76731981cb2f46d766"
+    },
+    {
+      "view": "mobile",
+      "path": "work/screenshots/windmill-bakery-nairobi-mobile.png",
+      "url": "https://amalraj020-a11y.github.io/10am-office-work/work/screenshots/windmill-bakery-nairobi-mobile.png",
+      "sha256": "6f2b193556a6abdcc05fbd2d874e5532f3654a481bd143b2fb19edb0ad043662"
+    }
+  ],
+  "outreach_text": "Hello Windmill Bakery team,\n\nI\u2019m Amala from MultiMax. We build affordable websites for local businesses. I put together an independent website concept based on the public listing for Windmill Bakery, Cafe And Snack Bar in Parklands. It\u2019s only a preview concept, not your official website, and can be adjusted to your preferences and photos.\n\nLive preview: https://amalraj020-a11y.github.io/10am-office-work/websites/windmill-bakery-nairobi/\nSource: https://github.com/amalraj020-a11y/10am-office-work/tree/a5b08e7/websites/windmill-bakery-nairobi\nDesktop screenshot: https://amalraj020-a11y.github.io/10am-office-work/work/screenshots/windmill-bakery-nairobi-desktop.png\nMobile screenshot: https://amalraj020-a11y.github.io/10am-office-work/work/screenshots/windmill-bakery-nairobi-mobile.png\n\nI\u2019ve attached both screenshots too. If the direction feels useful, reply and we can discuss a small agreed budget and what you\u2019d want changed. Online ordering or other backend features could be considered later if needed.\n\nBest,\nAmala\nMultiMax\n",
+  "channel": "email",
+  "message_id": ""
 }

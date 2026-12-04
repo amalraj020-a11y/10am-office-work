@@ -1,0 +1,39 @@
+{
+  "url": "https://amalraj020-a11y.github.io/10am-office-work/websites/windmill-bakery-nairobi/",
+  "http": 200,
+  "title": "Windmill Bakery, Cafe And Snack Bar | Parklands, Nairobi",
+  "business_identity": true,
+  "public_products": true,
+  "credits": true,
+  "placeholder_free": true,
+  "forms": 0,
+  "internal_links": [
+    "#top",
+    "#about",
+    "#bakes",
+    "#visit",
+    "#bakes",
+    "#visit",
+    "#top"
+  ],
+  "missing_anchor_targets": [],
+  "javascript_errors": [],
+  "failed_requests": [],
+  "http_errors": [],
+  "mobile_nav_opens": true,
+  "mobile_width": 390,
+  "mobile_scroll_width": 390,
+  "mobile_overflow": false,
+  "screenshots": [
+    {
+      "path": "work/screenshots/windmill-bakery-nairobi-desktop.png",
+      "sha256": "614df6a5a7f2134ca8d4f5a2f20d2f7c53247fda073f9d76731981cb2f46d766",
+      "bytes": 248839
+    },
+    {
+      "path": "work/screenshots/windmill-bakery-nairobi-mobile.png",
+      "sha256": "6f2b193556a6abdcc05fbd2d874e5532f3654a481bd143b2fb19edb0ad043662",
+      "bytes": 192580
+    }
+  ]
+}
