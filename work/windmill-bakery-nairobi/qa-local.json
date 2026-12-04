@@ -1,0 +1,22 @@
+[
+  {
+    "desktop_http": 200,
+    "name_present": true,
+    "credits": [
+      "Developed by MultiMax",
+      "Designed By HTML Codex",
+      "Distributed By ThemeWagon"
+    ],
+    "credit_check": true,
+    "placeholder_free": true,
+    "form_count": 0,
+    "link_count": 12,
+    "page_errors": [],
+    "failed_requests": [],
+    "mobile_width": 390,
+    "mobile_scroll_width": 390,
+    "mobile_overflow": false,
+    "mobile_menu_button": 1,
+    "hero_visible": true
+  }
+]

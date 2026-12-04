@@ -164,5 +164,15 @@
     "used_for": [
       "The Park Bakery (Bristol, United Kingdom)"
     ]
+  },
+  "Restoran": {
+    "source": "ThemeWagon free catalog / HTML Codex template",
+    "url": "https://themewagon.com/themes/restoran-free-responsive-bootstrap-5-restaurant-website-template/",
+    "repository": "https://github.com/technext/restoran",
+    "commit": "0ee66b19d60d64cf55bd739a00bed9120dd823ca",
+    "license": "Creative Commons Attribution 4.0 (HTML Codex; preserve author attribution and backlink)",
+    "used_for": [
+      "Windmill Bakery, Cafe And Snack Bar (Nairobi, Kenya)"
+    ]
   }
 }
