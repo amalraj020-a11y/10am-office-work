@@ -2,7 +2,7 @@
   "city": "Mexico City, Mexico",
   "category": "cafe",
   "source": "OpenStreetMap via Overpass API",
-  "queried_at": "2026-12-05T13:33:09.606407+00:00",
+  "queried_at": "2026-12-05T22:45:27.140703+00:00",
   "note": "No website tag is NOT proof a website is absent. Verify independently.",
   "candidates": [
     {
@@ -123,17 +123,6 @@
       "phone_unverified": "5256-0882",
       "source_url": "https://www.openstreetmap.org/node/4417075689",
       "osm_id": "node/4417075689",
-      "website_tag_absent": true,
-      "verification_status": "needs independent website and contact checks"
-    },
-    {
-      "business_name": "B41 Boulangerie",
-      "city": "Mexico City, Mexico",
-      "category": "cafe",
-      "email_unverified": "B41Boulangerie@gmail.com",
-      "phone_unverified": "52072427",
-      "source_url": "https://www.openstreetmap.org/node/4419565889",
-      "osm_id": "node/4419565889",
       "website_tag_absent": true,
       "verification_status": "needs independent website and contact checks"
     },
@@ -277,6 +266,17 @@
       "phone_unverified": "",
       "source_url": "https://www.openstreetmap.org/node/11378758769",
       "osm_id": "node/11378758769",
+      "website_tag_absent": true,
+      "verification_status": "needs independent website and contact checks"
+    },
+    {
+      "business_name": "Ella y Gatsby",
+      "city": "Mexico City, Mexico",
+      "category": "cafe",
+      "email_unverified": "ellaygatsby@gmail.com",
+      "phone_unverified": "",
+      "source_url": "https://www.openstreetmap.org/node/11467767249",
+      "osm_id": "node/11467767249",
       "website_tag_absent": true,
       "verification_status": "needs independent website and contact checks"
     }
