@@ -2,7 +2,7 @@
   "city": "São Paulo, Brazil",
   "category": "cafe",
   "source": "OpenStreetMap via Overpass API",
-  "queried_at": "2026-12-08T15:44:30.773717+00:00",
+  "queried_at": "2026-12-09T01:59:37.691211+00:00",
   "note": "No website tag is NOT proof a website is absent. Verify independently.",
   "candidates": [
     {
@@ -24,17 +24,6 @@
       "phone_unverified": "+55 11 3091-5696",
       "source_url": "https://www.openstreetmap.org/node/3662888561",
       "osm_id": "node/3662888561",
-      "website_tag_absent": true,
-      "verification_status": "needs independent website and contact checks"
-    },
-    {
-      "business_name": "Borges Café",
-      "city": "São Paulo, Brazil",
-      "category": "cafe",
-      "email_unverified": "",
-      "phone_unverified": "+55 11 2893-7703",
-      "source_url": "https://www.openstreetmap.org/node/3841730580",
-      "osm_id": "node/3841730580",
       "website_tag_absent": true,
       "verification_status": "needs independent website and contact checks"
     },
