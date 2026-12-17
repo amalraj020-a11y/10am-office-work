@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-17",
+  "slot": "2200",
+  "status": "missed_not_observed",
+  "checked_at": "2026-12-17T22:39:00+05:30",
+  "reason": "No GitHub Actions run for the Dec 17 22:00 Asia/Calcutta slot was present by 22:39 IST. Latest scheduled run began 16:37 IST and committed a run record for the 10 AM slot.",
+  "business_name": "",
+  "outreach": "not attempted",
+  "evidence": "https://github.com/amalraj020-a11y/10-am-office-work/actions",
+  "cost": "₹0"
+}
