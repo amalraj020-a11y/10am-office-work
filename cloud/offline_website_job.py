@@ -196,11 +196,16 @@ def main() -> int:
     index = site_dir / "index.html"
     index.write_text(site_html(candidate), encoding="utf-8")
     rendered = index.read_text(encoding="utf-8")
+    # site_html() HTML-escapes the business name and source URL, so compare the
+    # escaped forms. Raw strings never match a name with "&" or "'" in it.
     required = (
-        candidate["business_name"], "Developed by MultiMax", "Independent demo",
-        'name="viewport"', candidate["source_url"],
+        html.escape(candidate["business_name"]), "Developed by MultiMax", "Independent demo",
+        'name="viewport"', html.escape(candidate["source_url"], quote=True),
     )
-    if not all(item in rendered for item in required):
+    missing = [item for item in required if item not in rendered]
+    if missing:
+        print(json.dumps({"status": "validation_failed", "missing": missing,
+                          "business_name": candidate["business_name"]}))
         raise RuntimeError("Generated website failed deterministic content validation")
     screenshots(index, site_slug)
     live_url = f"https://amalraj020-a11y.github.io/10am-office-work/websites/{site_slug}/"

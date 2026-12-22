@@ -6,6 +6,11 @@ on:
     - cron: "30 4 * * *"
     - cron: "30 16 * * *"
   workflow_dispatch:
+    inputs:
+      replay_schedule:
+        description: Optional. Replay a missed slot, e.g. "30 4 * * *" for today's 10 AM IST or "30 16 * * *" for 10 PM IST
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -32,7 +37,7 @@ jobs:
 
       - name: Research, build, test and capture website
         env:
-          AMALA_SCHEDULE: ${{ github.event.schedule }}
+          AMALA_SCHEDULE: ${{ github.event.schedule || inputs.replay_schedule }}
         run: python cloud/offline_website_job.py
 
       - name: Commit run evidence
