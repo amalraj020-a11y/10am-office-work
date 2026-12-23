@@ -2,7 +2,7 @@
   "city": "Warsaw, Poland",
   "category": "bakery",
   "source": "OpenStreetMap via Overpass API",
-  "queried_at": "2026-12-22T21:37:44.239852+00:00",
+  "queried_at": "2026-12-23T11:41:27.760936+00:00",
   "note": "No website tag is NOT proof a website is absent. Verify independently.",
   "candidates": [
     {
@@ -24,17 +24,6 @@
       "phone_unverified": "+48 607 047 681",
       "source_url": "https://www.openstreetmap.org/node/5442951123",
       "osm_id": "node/5442951123",
-      "website_tag_absent": true,
-      "verification_status": "needs independent website and contact checks"
-    },
-    {
-      "business_name": "Oskroba",
-      "city": "Warsaw, Poland",
-      "category": "bakery",
-      "email_unverified": "",
-      "phone_unverified": "+48 605545969",
-      "source_url": "https://www.openstreetmap.org/node/6285416597",
-      "osm_id": "node/6285416597",
       "website_tag_absent": true,
       "verification_status": "needs independent website and contact checks"
     },
