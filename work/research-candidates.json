@@ -2,7 +2,7 @@
   "city": "São Paulo, Brazil",
   "category": "restaurant",
   "source": "OpenStreetMap via Overpass API",
-  "queried_at": "2026-12-24T21:23:27.696185+00:00",
+  "queried_at": "2026-12-25T11:46:30.143436+00:00",
   "note": "No website tag is NOT proof a website is absent. Verify independently.",
   "candidates": [
     {
@@ -248,17 +248,6 @@
       "verification_status": "needs independent website and contact checks"
     },
     {
-      "business_name": "Bovinu's Fast Grill",
-      "city": "São Paulo, Brazil",
-      "category": "restaurant",
-      "email_unverified": "",
-      "phone_unverified": "+55 11 3284-7756",
-      "source_url": "https://www.openstreetmap.org/node/4128789603",
-      "osm_id": "node/4128789603",
-      "website_tag_absent": true,
-      "verification_status": "needs independent website and contact checks"
-    },
-    {
       "business_name": "Gloria & Maria",
       "city": "São Paulo, Brazil",
       "category": "restaurant",
@@ -277,6 +266,17 @@
       "phone_unverified": "+55 11 2255-5407; +55 11 2236-8387",
       "source_url": "https://www.openstreetmap.org/node/4145742333",
       "osm_id": "node/4145742333",
+      "website_tag_absent": true,
+      "verification_status": "needs independent website and contact checks"
+    },
+    {
+      "business_name": "Lancheteria Happy House",
+      "city": "São Paulo, Brazil",
+      "category": "restaurant",
+      "email_unverified": "",
+      "phone_unverified": "+55 11 3337-0139",
+      "source_url": "https://www.openstreetmap.org/node/4280565490",
+      "osm_id": "node/4280565490",
       "website_tag_absent": true,
       "verification_status": "needs independent website and contact checks"
     }
