@@ -2,20 +2,9 @@
   "city": "Lisbon, Portugal",
   "category": "bakery",
   "source": "OpenStreetMap via Overpass API",
-  "queried_at": "2026-12-25T21:25:40.552399+00:00",
+  "queried_at": "2026-12-26T11:09:42.588477+00:00",
   "note": "No website tag is NOT proof a website is absent. Verify independently.",
   "candidates": [
-    {
-      "business_name": "A Padaria Portuguesa",
-      "city": "Lisbon, Portugal",
-      "category": "cafe",
-      "email_unverified": "",
-      "phone_unverified": "+351 213 535 230;+351 964 717 134",
-      "source_url": "https://www.openstreetmap.org/node/3663653601",
-      "osm_id": "node/3663653601",
-      "website_tag_absent": true,
-      "verification_status": "needs independent website and contact checks"
-    },
     {
       "business_name": "Doces com Historia",
       "city": "Lisbon, Portugal",
