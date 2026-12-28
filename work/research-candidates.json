@@ -2,7 +2,7 @@
   "city": "Mexico City, Mexico",
   "category": "cafe",
   "source": "OpenStreetMap via Overpass API",
-  "queried_at": "2026-12-27T20:52:14.130879+00:00",
+  "queried_at": "2026-12-28T13:30:50.769467+00:00",
   "note": "No website tag is NOT proof a website is absent. Verify independently.",
   "candidates": [
     {
@@ -101,17 +101,6 @@
       "phone_unverified": "+52 55 5521 2581",
       "source_url": "https://www.openstreetmap.org/node/4335676893",
       "osm_id": "node/4335676893",
-      "website_tag_absent": true,
-      "verification_status": "needs independent website and contact checks"
-    },
-    {
-      "business_name": "Café Avellaneda",
-      "city": "Mexico City, Mexico",
-      "category": "cafe",
-      "email_unverified": "cafe_avellaneda@hotmail.com",
-      "phone_unverified": "",
-      "source_url": "https://www.openstreetmap.org/node/4348835091",
-      "osm_id": "node/4348835091",
       "website_tag_absent": true,
       "verification_status": "needs independent website and contact checks"
     },
@@ -277,6 +266,17 @@
       "phone_unverified": "+52 55 4083 5407",
       "source_url": "https://www.openstreetmap.org/node/11477223808",
       "osm_id": "node/11477223808",
+      "website_tag_absent": true,
+      "verification_status": "needs independent website and contact checks"
+    },
+    {
+      "business_name": "Once Once Café",
+      "city": "Mexico City, Mexico",
+      "category": "cafe",
+      "email_unverified": "",
+      "phone_unverified": "+52 55 2899 0402",
+      "source_url": "https://www.openstreetmap.org/node/11892538328",
+      "osm_id": "node/11892538328",
       "website_tag_absent": true,
       "verification_status": "needs independent website and contact checks"
     }
