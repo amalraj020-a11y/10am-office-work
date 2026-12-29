@@ -2,7 +2,7 @@
   "city": "Mexico City, Mexico",
   "category": "cafe",
   "source": "OpenStreetMap via Overpass API",
-  "queried_at": "2026-12-29T00:43:27.196937+00:00",
+  "queried_at": "2026-12-29T12:53:21.630177+00:00",
   "note": "No website tag is NOT proof a website is absent. Verify independently.",
   "candidates": [
     {
@@ -237,17 +237,6 @@
       "verification_status": "needs independent website and contact checks"
     },
     {
-      "business_name": "Ella y Gatsby",
-      "city": "Mexico City, Mexico",
-      "category": "cafe",
-      "email_unverified": "ellaygatsby@gmail.com",
-      "phone_unverified": "",
-      "source_url": "https://www.openstreetmap.org/node/11467767249",
-      "osm_id": "node/11467767249",
-      "website_tag_absent": true,
-      "verification_status": "needs independent website and contact checks"
-    },
-    {
       "business_name": "Holland Wafels",
       "city": "Mexico City, Mexico",
       "category": "cafe",
@@ -277,6 +266,17 @@
       "phone_unverified": "+52 55 5533 3993",
       "source_url": "https://www.openstreetmap.org/node/12217252531",
       "osm_id": "node/12217252531",
+      "website_tag_absent": true,
+      "verification_status": "needs independent website and contact checks"
+    },
+    {
+      "business_name": "Obscuro Café",
+      "city": "Mexico City, Mexico",
+      "category": "cafe",
+      "email_unverified": "",
+      "phone_unverified": "+52 5534262575",
+      "source_url": "https://www.openstreetmap.org/node/12806260801",
+      "osm_id": "node/12806260801",
       "website_tag_absent": true,
       "verification_status": "needs independent website and contact checks"
     }
