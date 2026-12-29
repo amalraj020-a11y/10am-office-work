@@ -2,7 +2,7 @@
   "city": "Mexico City, Mexico",
   "category": "cafe",
   "source": "OpenStreetMap via Overpass API",
-  "queried_at": "2026-12-28T13:30:50.769467+00:00",
+  "queried_at": "2026-12-29T00:43:27.196937+00:00",
   "note": "No website tag is NOT proof a website is absent. Verify independently.",
   "candidates": [
     {
@@ -79,17 +79,6 @@
       "phone_unverified": "+52 55 7158 5381",
       "source_url": "https://www.openstreetmap.org/node/4222791152",
       "osm_id": "node/4222791152",
-      "website_tag_absent": true,
-      "verification_status": "needs independent website and contact checks"
-    },
-    {
-      "business_name": "Chapata Vive",
-      "city": "Mexico City, Mexico",
-      "category": "cafe",
-      "email_unverified": "chapatavivecop@gmail.com",
-      "phone_unverified": "+52 55 5235 9166",
-      "source_url": "https://www.openstreetmap.org/node/4252006143",
-      "osm_id": "node/4252006143",
       "website_tag_absent": true,
       "verification_status": "needs independent website and contact checks"
     },
@@ -277,6 +266,17 @@
       "phone_unverified": "+52 55 2899 0402",
       "source_url": "https://www.openstreetmap.org/node/11892538328",
       "osm_id": "node/11892538328",
+      "website_tag_absent": true,
+      "verification_status": "needs independent website and contact checks"
+    },
+    {
+      "business_name": "El Silo",
+      "city": "Mexico City, Mexico",
+      "category": "cafe",
+      "email_unverified": "",
+      "phone_unverified": "+52 55 5533 3993",
+      "source_url": "https://www.openstreetmap.org/node/12217252531",
+      "osm_id": "node/12217252531",
       "website_tag_absent": true,
       "verification_status": "needs independent website and contact checks"
     }
