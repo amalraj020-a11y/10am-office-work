@@ -2,7 +2,7 @@
   "city": "Mexico City, Mexico",
   "category": "cafe",
   "source": "OpenStreetMap via Overpass API",
-  "queried_at": "2026-12-29T12:53:21.630177+00:00",
+  "queried_at": "2026-12-29T22:18:41.385835+00:00",
   "note": "No website tag is NOT proof a website is absent. Verify independently.",
   "candidates": [
     {
@@ -68,17 +68,6 @@
       "phone_unverified": "+52 55 4444 3918",
       "source_url": "https://www.openstreetmap.org/node/4164133092",
       "osm_id": "node/4164133092",
-      "website_tag_absent": true,
-      "verification_status": "needs independent website and contact checks"
-    },
-    {
-      "business_name": "Hey! Brew Bar",
-      "city": "Mexico City, Mexico",
-      "category": "cafe",
-      "email_unverified": "holabrewbcafe@gmail.com",
-      "phone_unverified": "+52 55 7158 5381",
-      "source_url": "https://www.openstreetmap.org/node/4222791152",
-      "osm_id": "node/4222791152",
       "website_tag_absent": true,
       "verification_status": "needs independent website and contact checks"
     },
@@ -277,6 +266,17 @@
       "phone_unverified": "+52 5534262575",
       "source_url": "https://www.openstreetmap.org/node/12806260801",
       "osm_id": "node/12806260801",
+      "website_tag_absent": true,
+      "verification_status": "needs independent website and contact checks"
+    },
+    {
+      "business_name": "Cuhtli",
+      "city": "Mexico City, Mexico",
+      "category": "cafe",
+      "email_unverified": "hola.cuhtli@gmail.com",
+      "phone_unverified": "+52 55 6387 3007",
+      "source_url": "https://www.openstreetmap.org/node/12974814203",
+      "osm_id": "node/12974814203",
       "website_tag_absent": true,
       "verification_status": "needs independent website and contact checks"
     }
