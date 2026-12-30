@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-30",
+  "slot": "1000",
+  "status": "complete",
+  "business_name": "Cafe Habitual",
+  "city": "S\u00e3o Paulo, Brazil",
+  "source": "https://www.openstreetmap.org/way/1229455896",
+  "website_tag_absent": true,
+  "contact_status": "needs independent confirmation",
+  "outreach_status": "draft_only",
+  "site_path": "websites/cafe-habitual/index.html",
+  "live_url": "https://amalraj020-a11y.github.io/10am-office-work/websites/cafe-habitual/",
+  "screenshots": [
+    "work/screenshots/cafe-habitual-desktop.png",
+    "work/screenshots/cafe-habitual-mobile.png"
+  ],
+  "tests": "PASS",
+  "money_impact": "\u20b90",
+  "credential_access": "none",
+  "note": "Public OpenStreetMap evidence had no website tag, which is not proof that no website exists. Contact is unverified; outreach remains draft-only until independent identity/contact verification."
+}
