@@ -2,7 +2,7 @@
   "city": "São Paulo, Brazil",
   "category": "cafe",
   "source": "OpenStreetMap via Overpass API",
-  "queried_at": "2026-12-31T22:02:20.928052+00:00",
+  "queried_at": "2027-01-01T13:00:29.033951+00:00",
   "note": "No website tag is NOT proof a website is absent. Verify independently.",
   "candidates": [
     {
@@ -90,17 +90,6 @@
       "phone_unverified": "+55 11 5041-5229",
       "source_url": "https://www.openstreetmap.org/node/5980471073",
       "osm_id": "node/5980471073",
-      "website_tag_absent": true,
-      "verification_status": "needs independent website and contact checks"
-    },
-    {
-      "business_name": "Café Colombiano",
-      "city": "São Paulo, Brazil",
-      "category": "cafe",
-      "email_unverified": "",
-      "phone_unverified": "+55 11 3331 5689",
-      "source_url": "https://www.openstreetmap.org/node/11617784333",
-      "osm_id": "node/11617784333",
       "website_tag_absent": true,
       "verification_status": "needs independent website and contact checks"
     },
